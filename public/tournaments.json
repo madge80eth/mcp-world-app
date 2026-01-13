@@ -1,0 +1,13 @@
+{
+  "sessionId": "world-demo-001",
+  "streamStartTime": "2025-01-02T20:00:00Z",
+  "streamUrl": "https://retake.tv/maxcraicpoker",
+  "tournaments": [
+    { "name": "PKO Bounty Hunter $5", "buyIn": "$5" },
+    { "name": "Sunday Storm $10", "buyIn": "$10" },
+    { "name": "Mini Main Event $20", "buyIn": "$20" },
+    { "name": "Turbo Knockout $7", "buyIn": "$7" },
+    { "name": "Deep Stack $15", "buyIn": "$15" },
+    { "name": "Hyper Turbo $3", "buyIn": "$3" }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Max Craic Poker",
+  "version": "1.0.0",
+  "description": "Win real money from poker tournament profits through transparent raffles powered by World ID",
+  "icon_url": "https://maxcraicpoker.com/mcp-logo.png",
+  "home_url": "https://mcp-world.vercel.app/mini-app",
+  "privacy_policy_url": "https://maxcraicpoker.com/privacy",
+  "terms_of_service_url": "https://maxcraicpoker.com/terms",
+  "supported_platforms": ["world_app"],
+  "permissions": {
+    "verify": true,
+    "wallet_auth": true
+  },
+  "category": "gaming",
+  "developer": {
+    "name": "Max Craic Poker",
+    "website": "https://maxcraicpoker.com"
+  }
+}
